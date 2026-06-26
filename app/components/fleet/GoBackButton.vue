@@ -1,0 +1,12 @@
+<!--------@/components/fleet/GoBackButton.vue---------------------------------->
+<template><div>
+
+    <!-- Go Back Button -->
+    <UButton class="" to="javascript:history.back()">
+            <Icon name="ph:arrow-left" class="h-4 w-4 align-middle" />
+            Go Back
+
+    </UButton>
+    
+</div></template>
+<!--------@/components/fleet/GoBackButton.vue---------------------------------->

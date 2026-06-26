@@ -1,0 +1,79 @@
+/*--------@/assets/css/ui.css-------------------------------------------------*/
+/******************************************************************************/
+/*
+/* UI CSS
+/* 
+/******************************************************************************/
+:root {
+    --ui-radius: 1rem;
+    --ui-radius-round: 1.5rem;
+    --ui-min-w-col: 10rem;
+}
+/******************************************************************************/
+/* Buttons
+/******************************************************************************/
+/*
+
+ bg-(--ui-secondary) 
+
+*/
+.button-default {  @apply rounded-sm justify-center whitespace-normal
+    text-lg font-bold text-(--ui-bg) dark:text-(--ui-secondary)
+    bg-(--ui-secondary) dark:bg-(--color-zinc-700)
+    shadow-sm shadow-black dark:shadow-white/70
+    active:text-(--ui-primary);  
+}
+/* .stga-button { @apply 
+    shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1),0_2px_4px_-1px_rgba(0,0,0,0.06)] 
+    hover:shadow-[0_-8px_10px_-1px_rgba(0,0,0,0.2),0_4px_6px_-1px_rgba(0,0,0,0.1)] transition-shadow duration-200; } */
+
+/* .stga-button-icon { @apply p-2 
+    rounded-lg bg-(--ui-secondary) dark:bg-(--color-zinc-700)
+    stroke-(--ui-bg) dark:stroke-(--ui-secondary) 
+    fill-(--ui-bg) dark:fill-(---ui-secondary)
+    shadow-sm; 
+} */
+/* .stga-button { @apply w-fit p-2 justify-center whitespace-normal
+    rounded-lg bg-(--ui-secondary) dark:bg-(--color-zinc-700)
+    stroke-(--ui-bg) dark:stroke-(--ui-secondary) 
+    fill-(--ui-bg) dark:fill-(---ui-secondary)
+shadow-lg
+    shadow-sm  shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1),0_2px_4px_-1px_rgba(0,0,0,0.06)] 
+    hover:shadow-[0_-8px_10px_-1px_rgba(0,0,0,0.2),0_4px_6px_-1px_rgba(0,0,0,0.1)] 
+    
+    transition-shadow duration-200; 
+} */
+
+.stga-button-tag { @apply p-3 justify-center whitespace-normal 
+    text-white dark:text-white
+    rounded-4xl bg-(--ui-primary) shadow-transparent; 
+}
+
+.button-social-icon { @apply size-12 !bg-transparent ring-transparent shadow-transparent; }
+
+.stga-button-round  { --ui-radius-round: 1.5rem; }
+
+.stga-shadow-smaller { @apply shadow-xs; }
+.stga-shadow-small { @apply shadow-md; }
+.stga-shadow { @apply  shadow-[2px_2px_0_0_#a8a29e] dark:shadow-[2px_2px_0_0_#0f172a]; }
+.stga-shadow-big { @apply shadow-xl; }
+.stga-shadow-rbig { @apply shadow-2xl; }
+
+.card-glass-narrow { @apply 
+    rounded-md bg-transparent dark:bg-gray-950/20
+    border border-stone-200 dark:border-gray-700
+    /*                  stone-300                         gray-900 */
+    shadow-[2px_2px_0_0_#a8a29e] dark:shadow-[2px_2px_0_0_#0f172a];
+
+}
+.card-glass-link { @apply
+    rounded-md bg-transparent dark:bg-gray-950/20
+    /*                  stone-300                         gray-900 */
+    shadow-[2px_2px_0_0_#a8a29e] dark:shadow-[2px_2px_0_0_#0f172a]
+    cursor-pointer transition ease-in-out
+    border-transparent ring-0 dark:ring-0
+    drop-shadow-md hover:drop-shadow-lg 
+    /*                        stone-400                              gray-800 */
+    hover:shadow-[3px_3px_0_0_#a8a29e] dark:hover:shadow-[3px_3px_0_0_black];
+}
+/*--------@/assets/css/ui.css-------------------------------------------------*/

@@ -1,0 +1,57 @@
+/*--------@/app/assets/css/typography.css-------------------------------------->
+/******************************************************************************/
+/*
+/* Typography
+/* 
+/******************************************************************************/
+@font-face {
+    font-family: 'Bebas Neue';
+    src: url('/fonts/BebasNeue-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Inter';
+    src: url('/fonts/Inter-VariableFont_opsz, .ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Roboto';
+    src: url('/fonts/Roboto-VariableFont_wdth,wght.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@theme static {
+    --font-sans: 'Inter-VariableFont_opsz', sans-serif;
+}
+h1 { @apply pt-8 pb-10 text-4xl text-center font-extrabold; }
+h2 { @apply py-8 text-3xl text-center font-extrabold; }
+p { @apply text-left py-2; }
+.post-p { @apply mb-8 text-justify; }
+a { @apply text-(--ui-secondary) hover:text-(--ui-primary)
+    active:text-(--ui-primary) focus:text-(--ui-primary); 
+}
+/******************************************************************************/
+/* Bow
+/******************************************************************************/
+.mainmenu { @apply text-lg sm:text-2xl font-normal 
+    text-shadow-lg dark:text-shadow-sm shadow-black dark:text-shadow-white/50;
+    font-family: 'Bebas Neue', sans-serif;
+}
+/******************************************************************************/
+/* Transom
+/******************************************************************************/
+.transom { @apply text-base font-extrabold; }
+.transom-menu-item { @apply text-shadow-lg dark:text-shadow-md shadow-black dark:text-shadow-white/50; }
+/******************************************************************************/
+/* Page Signature
+/******************************************************************************/
+.page-sig {
+    @apply m-0 p-0 !text-center text-2xl font-bold
+        text-(--ui-primary);
+}
+/*--------@/app/assets/css/typography.css-------------------------------------*/

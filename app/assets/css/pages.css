@@ -1,0 +1,33 @@
+/*--------@/assets/css/pages.css----------------------------------------------->
+/******************************************************************************/
+/* FAQ
+/******************************************************************************/
+.faq {
+    @apply py-2 px-0 break-inside-avoid ;
+}
+.faq-item-colored {
+    @apply m-2 p-4 bg-(--ui-color-voices) rounded-sm;
+}
+.faq-item {
+    @apply m-2 p-4 rounded-sm;
+}
+.faq-q { @apply py-2 text-left font-extrabold; }
+/******************************************************************************/
+/* Get Involved (action)
+/******************************************************************************/
+.action-card {
+    @apply w-full mb-4 p-5 break-inside-avoid
+       rounded-md  bg-(--ui-secondary-4) dark:bg-(--ui-primary-2)
+       inline-block;
+}
+.card-heading { 
+    @apply text-xl font-extrabold;
+}
+.stga-card-p { @apply text-left; 
+}
+.no-wrap-grow {  
+  white-space: nowrap;
+  /* Allow the div to grow as needed */
+  display: inline-block;
+}
+/*--------@/assets/css/pages.css----------------------------------------------*/
